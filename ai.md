@@ -46,3 +46,9 @@
 ##### &emsp;&nbsp;&emsp; ● Losing a competitive advantage
 ##### &emsp;&nbsp;&emsp; ● Damage client trust
 ###### &emsp;&emsp; ✓ ALWAYS CHECK THE DATA POLICY OF THE AI TOOL (if in doubt: consult an IT or InfoSec expert)
+
+# AI Safety Checklist (habit, practice)
+### - *Am I sharing sensitive information?*
+### - *Can I verify factual outputs?*
+### - *Could the result be biased?*
+### - *Is the information time-sensitive?*
