@@ -7,3 +7,6 @@
 #####    - BACKGROUND INFORMATION THAT SHAPES HOW THE TASK SHOULD BE DONE
 ### EXAMPLES
 #####    - WHAT "GOOD" LOOKS LIKE
+
+## The KEY Question
+### --- If I gave this instructions to a smart junior teammate, could they complete the task successfully?
