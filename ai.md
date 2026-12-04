@@ -12,3 +12,5 @@
 ### --- If I gave this instructions to a smart junior teammate, could they complete the task successfully?
 
 ###### remember that ai is capable but context-blind
+
+#### generate, evaluate, refine, repeat
