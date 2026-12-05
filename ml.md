@@ -23,3 +23,24 @@
 ● **Training a model**: when a model is being built from training data
 
 &emsp; ◯ can take from nanoseconds to weeks
+
+# Machine Learning Workflow
+
+<img width="978" height="515" alt="Screenshot 2026-12-05 at 19 15 32" src="https://github.com/user-attachments/assets/06604d31-75e1-455e-a053-efa2898b7c4b" />
+
+
+### Step 1: *Extract Features*
+### Step 2: *Split Dataset*
+#### &emsp; ▶︎ Test dataset: *unseen data* (-> 4)
+#### &emsp; ▶︎ Train dataset (-> 3)
+### &emsp;&emsp; Step 3: *Train model*
+#### &emsp;&emsp;&emsp ▷ To do this, the train dataset is inputted into a chosen ML model
+### Step 4: *Evaluate*
+#### &emsp; ● Many ways to evaluate:
+##### &emsp;&emsp; ◯ What is the average error of the predictions?
+##### &emsp;&emsp; ◯ What percentage of the model's predictions fell within a 10% margin of the true value?
+#### Ask in the end: Is the performance good enough?
+#### &emsp; ☐ YES: Our model is ready to use
+#### &emsp; ☐ NO: Tune the model and re-train it(*Step 3*)
+##### &emsp;&emsp; ◯ e.g., change the model's options, add/remove features
+###### tuning the model can take a while and if performance isn't improving, often times it means you don't have enough training data
