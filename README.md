@@ -1,1 +1,1 @@
-# Learning the fundamentals of GitHub
+# Learning the fundamentals of GitHub, AI and ML
