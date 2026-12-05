@@ -30,12 +30,16 @@
 
 
 ### Step 1: *Extract Features*
+#### &nbsp; ❖ Choosing features and manipulating the dataset
 ### Step 2: *Split Dataset*
+#### &nbsp; ❖ Train and test dataset
 #### &emsp; ▶︎ Test dataset: *unseen data* (-> 4)
 #### &emsp; ▶︎ Train dataset (-> 3)
-### &emsp;&emsp; Step 3: *Train model*
-#### &emsp;&emsp;&emsp ▷ To do this, the train dataset is inputted into a chosen ML model
+### Step 3: *Train model*
+#### &nbsp; ❖ Input train dataset into a machine learning model
+#### &emsp; ▶︎ To do this, the train dataset is inputted into a chosen ML model
 ### Step 4: *Evaluate*
+#### &nbsp; ❖ *If desired performance isn't reached*: tune the model and repeat Step 3
 #### &emsp; ● Many ways to evaluate:
 ##### &emsp;&emsp; ◯ What is the average error of the predictions?
 ##### &emsp;&emsp; ◯ What percentage of the model's predictions fell within a 10% margin of the true value?
@@ -44,3 +48,5 @@
 #### &emsp; ☐ NO: Tune the model and re-train it(*Step 3*)
 ##### &emsp;&emsp; ◯ e.g., change the model's options, add/remove features
 ###### tuning the model can take a while and if performance isn't improving, often times it means you don't have enough training data
+
+<img width="781" height="350" alt="Screenshot 2026-12-05 at 19 29 05" src="https://github.com/user-attachments/assets/0d82cc36-802b-4f89-8ba0-108d490613c2" />
